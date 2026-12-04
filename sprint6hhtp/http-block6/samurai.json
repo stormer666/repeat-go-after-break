@@ -1,0 +1,24 @@
+{
+    "id": 1,
+    "name": "Kenshin",
+    "age": 28,
+    "rank": "Master",
+    "alive": true,
+    "mentor": null,
+    "weapons": [
+        "katana",
+        "tanto"
+    ],
+    "clan": {
+        "name": "Himura",
+        "location": "Kyoto",
+        "members": 15
+
+    },
+    "stats": {
+        "strength": 95,
+        "agility": 99,
+        "endurance": 85
+    }
+
+}
