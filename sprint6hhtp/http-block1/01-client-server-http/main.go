@@ -19,6 +19,11 @@ func samuraiHandler(res http.ResponseWriter, req *http.Request) {
 		http.Error(res, "invalid method", http.StatusMethodNotAllowed)
 		return
 	}
+	header := req.Header.Get("Content-Type")
+	if header != "application/json" {
+		http.Error(res, "Only JSON is supported", http.StatusUnsupportedMediaType)
+		return
+	}
 
 	body, err := io.ReadAll(req.Body)
 	if err != nil {
@@ -30,7 +35,7 @@ func samuraiHandler(res http.ResponseWriter, req *http.Request) {
 	res.WriteHeader(http.StatusCreated)
 	res.Write([]byte("Samurai created!"))
 	fmt.Printf("Status: %d", http.StatusCreated)
-	fmt.Print("Body: %s", body)
+	fmt.Printf("Body: %s", body)
 
 }
 
