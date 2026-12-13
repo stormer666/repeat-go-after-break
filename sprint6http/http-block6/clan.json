@@ -1,0 +1,45 @@
+{
+        "clan_name": "Himura",
+        "location": "Kyoto",
+        "active": true,
+        "members_count": 3,
+        "samurai": [
+           {
+                "id": 1,
+                "name": "Kenshin",
+                "rank": "Master",
+                "level": 99,
+                "alive": true,
+                "weapons": [
+                    "katana",
+                    "tanto"
+                ] 
+            },
+           {
+                "id": 2,
+                "name": "Atsu",
+                "rank": "Warrior",
+                "level": 75,
+                "alive": true,
+                "weapons": [
+                    "kusarigama"
+                ]
+            },
+            {
+                "id": 3,
+                "name": "Jin",
+                "rank": "Ronin",
+                "level": 90,
+                "alive": false,
+                "weapons": [
+                    "katana",
+                    "bow"
+                ]
+            }
+        ],
+        "settings": {
+            "registration_open": true,
+            "max_members": 50,
+            "description": null
+        } 
+}
